@@ -1,5 +1,7 @@
 # The Next Order / 下一单
 
+[Play The Next Order](https://sunyifan1120-ctrl.github.io/the-next-order/)
+
 An interactive Twine story by Yifan Sun about two connected food deliveries and a disputed account record.
 
 You play Lin, a nineteen-year-old rider working in the town where he grew up. His first month has not paid what he expected. Two meals are waiting at the noodle shop.
